@@ -1,0 +1,31 @@
+# Python environments
+.venv/
+.env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# PyCache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.idea/
+.vscode/
+
+# YOLOv8 specific
+runs/
+*.pt
+!yolov8n.pt # Only ignore custom large models, but base models are also usually too big. Actually, let's ignore all .pt
+*.cache
+
+# Project specific data and outputs
+data/
+outputs/
+models/
+
+# OS specific
+.DS_Store
+Thumbs.db

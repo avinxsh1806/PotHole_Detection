@@ -1,0 +1,7 @@
+path: C:/Users/User/OneDrive/Desktop/PotHole/data/dataset/Pothole Detection.v10-v5-rotation-only.yolov8
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pothole']
